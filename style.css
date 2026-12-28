@@ -51,7 +51,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tail .btn{min-height:42px;padding:4px 14px}
 #motion{display:grid;place-items:center;width:42px;height:42px;border:0;border-radius:10px;background:none;color:var(--soft)}
 #motion:hover{background:var(--panel);color:var(--ink)}
-.bsd{font-size:15px;color:var(--soft)}
+.bsd{position:absolute;top:0;right:0;padding:3px 8px;font-size:12px;line-height:1.200;color:var(--soft);white-space:nowrap}
 #progress{position:absolute;inset:auto 0 -1px;height:2px;background:linear-gradient(to left,var(--hc),var(--hx));transform-origin:right;transform:scaleX(0)}
 
 /* באנר ראשי */
@@ -245,7 +245,7 @@ dialog .wideimg{max-width:none;width:max(100%,1200px);max-height:none}
 .turn *{transition:background-color .6s,color .6s,border-color .6s!important}
 
 .still *,.still *::before,.still *::after{animation-play-state:paused!important}
-@media(max-width:1300px){#bar{gap:12px}#bar nav a{padding-inline:9px;font-size:16px}.bsd{display:none}}
+@media(max-width:1300px){#bar{gap:12px}#bar nav a{padding-inline:9px;font-size:16px}}
 @media(max-width:1000px){
 html{scroll-padding-top:112px}
 #bar{height:auto;flex-wrap:wrap;gap:0 12px;padding-top:8px}
@@ -260,7 +260,7 @@ article:nth-child(even) .shot{order:0}
 }
 @media(max-width:600px){
 .git{width:42px;padding:0!important;justify-content:center;border:0;font-size:0}.git .i{width:24px;height:24px}
-.pick{position:static}#pals{top:60px;left:18px}#tip{top:calc(100% + 12px);left:18px}#tip::before{left:142px}#palBtn{width:44px;padding:0;justify-content:center}#palBtn span{display:none}
+.pick{position:static}#pals{top:68px;left:18px}#bar{padding-top:16px}#tip{top:calc(100% + 12px);left:18px}#tip::before{left:142px}#palBtn{width:44px;padding:0;justify-content:center}#palBtn span{display:none}
 .prices,.works,.path{grid-template-columns:1fr}
 .prices>div,.prices>div:first-child,.prices>.avrech{padding-inline:18px}
 .caps,.three{gap:12px}.caps section{padding:16px 14px}.three{grid-template-columns:1fr}
@@ -271,3 +271,4 @@ article:nth-child(even) .shot{order:0}
 html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
 .trace{stroke-dashoffset:0}.js .rv{opacity:1;transform:none}#motion{display:none}
 }
+@media(max-width:340px){.tail{gap:0}#bar{column-gap:4px}}

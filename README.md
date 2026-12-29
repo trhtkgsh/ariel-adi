@@ -1,6 +1,6 @@
 # אריאל עדי - מפתח תוכנה וגרפיקאי
 
-אתר תדמית: https://trhtkgsh.github.io/ariel-adi/
+אתר תדמית: https://ariel-adi.co.il/
 
 אתר סטטי, בלי שלב בנייה: `index.html`, `style.css`, `app.js`. ערכת ברירת המחדל נקבעת ב-`data-pal` שבתגית `html`.
 

@@ -90,5 +90,5 @@ $('#sw').addEventListener('click',()=>paint(pals[(pals.findIndex(p=>p[0]===root.
 if(!known)setTimeout(()=>{if(!$('#pals').hidden||root.dataset.touched)return;tip.hidden=false;try{localStorage.tip=1}catch{}setTimeout(()=>tip.hidden=true,8000)},2500)}
 
 // העתקת המייל
-$('#copy').addEventListener('click',async()=>{const s=$('#copy span');try{await navigator.clipboard.writeText('trhtkgsh@gmail.com');s.textContent='המייל הועתק'}catch{s.textContent='trhtkgsh@gmail.com'}setTimeout(()=>s.textContent='העתקת המייל',2500)});
+$('#copy').addEventListener('click',async()=>{const s=$('#copy span');try{await navigator.clipboard.writeText('ariel@ariel-adi.co.il');s.textContent='המייל הועתק'}catch{s.textContent='ariel@ariel-adi.co.il'}setTimeout(()=>s.textContent='העתקת המייל',2500)});
 }
